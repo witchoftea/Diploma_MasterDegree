@@ -11,7 +11,7 @@ ELEVATION = 58
 START = datetime(2025, 1, 1)
 END = datetime(2025, 12, 31)
 
-OUTPUT_FILE = Path("../monthly_data/Meteostat_data_25.csv")
+OUTPUT_FILE = Path("../monthly_data/Meteostat_data_5.csv")
 
 NUMBER_OF_STATIONS = 5
 
