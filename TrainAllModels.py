@@ -18,7 +18,7 @@ def execute_script(script_name: str) -> None:
     if not script_path.is_file():
         raise FileNotFoundError(f"Python script not found: {script_path}")
 
-    print("\\n" + "=" * 72)
+    print("=" * 72)
     print(f"EXECUTING: {script_name}")
     print("=" * 72, flush=True)
 
