@@ -25,6 +25,7 @@ def execute_script(script_name: str) -> None:
     subprocess.run(
         [sys.executable, str(script_path)],
         cwd=TRAINING_DIR,
+        stdout=subprocess.DEVNULL,
         check=True,
     )
 

@@ -3,9 +3,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-# ==================================================
 # CONFIGURATION
-# ==================================================
 
 PROJECT_DIR = Path(__file__).resolve().parent
 DATA_DIR = PROJECT_DIR / "getting_data"
@@ -15,11 +13,6 @@ SCRIPTS = [
     "Getting_data_from_Meteostat.py",
     "Merge_airquality_and_weather_data.py"
 ]
-
-
-# ==================================================
-# EXECUTION
-# ==================================================
 
 def run_script(script_name):
 
@@ -31,12 +24,13 @@ def run_script(script_name):
         )
 
     print("\n" + "=" * 60)
-    print(f"EXECUTING: {script_name}")
+    print(f"EXECUTING: {script_name} 📜")
     print("=" * 60)
 
     subprocess.run(
         [sys.executable, str(script_path)],
         cwd=PROJECT_DIR,
+        stdout=subprocess.DEVNULL,
         check=True
     )
 
@@ -49,9 +43,7 @@ def run_script(script_name):
 
 def main():
 
-    print("=" * 60)
-    print("AIR QUALITY DATA PIPELINE")
-    print("=" * 60)
+    print("GETTING DATA FROM SOURCES")
 
     try:
 
