@@ -8,3 +8,4 @@ statsmodels~=0.15.0
 scikit-learn~=1.9.1
 xgboost~=3.4.1
 meteostat~=2.2.3
+openaq~=1.2.0
