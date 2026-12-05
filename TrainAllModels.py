@@ -68,7 +68,7 @@ def main() -> int:
             )
             return 1
 
-    print("\\nAll three model-training scripts completed successfully.")
+    print("All three model-training scripts completed successfully.✅")
     return 0
 
 if __name__ == "__main__":
