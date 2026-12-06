@@ -70,7 +70,7 @@ def main():
     skill = pd.DataFrame(skill_rows)
     skill.to_csv(OUT_DIR / "skill_scores.csv", index=False)
     skill.to_pickle(OUT_DIR / "skill_scores.pkl")
-    print("\nSkill scores vs persistence")
+    print("\nSkill scores")
     print(skill.to_string(index=False, float_format=lambda v: f"{v:.4f}"))
 
 
